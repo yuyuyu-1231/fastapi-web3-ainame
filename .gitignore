@@ -1,0 +1,23 @@
+# ===== 环境变量（含敏感凭证，严禁提交）=====
+.env
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 前端（uni-app）=====
+frontend/unpackage/
+frontend/node_modules/
+frontend/.hbuilderx/
+
+# ===== 其他 =====
+.DS_Store
+*.log
